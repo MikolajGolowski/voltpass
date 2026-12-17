@@ -1,0 +1,83 @@
+{
+  "@context": [
+    "https://w3id.org/battery-passport/v1",
+    "https://voltpass.techrelis.com/ns/din-99100-2025.jsonld"
+  ],
+  "@type": "BatteryPassport",
+  "batteryIdentifier": "https://id.alpinestorage.example.eu/01/04260999990029/21/BESS-LFP-10200-014",
+  "gs1DigitalLink": "https://id.alpinestorage.example.eu/01/04260999990029/21/BESS-LFP-10200-014",
+  "batteryCategory": "INDUSTRIAL_GT_2KWH",
+  "manufacturer": {
+    "identifier": "EORI-AT771209881",
+    "name": "AlpineStorage Systems GmbH",
+    "address": "Gewerbepark 8, 4020 Linz, Austria",
+    "email": "bess-compliance@alpinestorage.example.eu"
+  },
+  "manufacturingPlace": "Linz, Austria",
+  "manufacturingDate": "2027-01-25",
+  "puttingIntoServiceDate": "2027-03-01",
+  "batteryStatus": "ORIGINAL",
+  "batteryMassKg": 112.0,
+  "batteryModel": "AS-RACK-LFP-10.2KWH",
+  "warrantyPeriodYears": 10,
+  "labels": {
+    "separateCollectionSymbol": true,
+    "cadmiumLeadSymbol": "NONE",
+    "extinguishingAgent": "Water mist, CO2, clean agent",
+    "meaningOfSymbolsUrl": "https://id.alpinestorage.example.eu/docs/symbols.pdf"
+  },
+  "conformity": {
+    "euDeclarationOfConformityUrl": "https://id.alpinestorage.example.eu/docs/doc-lfp10.pdf",
+    "ceMarkingDeclared": true,
+    "safetyMeasuresUrl": "https://id.alpinestorage.example.eu/docs/safety-bess.pdf",
+    "testReportsUrl": "https://authorities.alpinestorage.example.eu/tests/iec62619-report.pdf"
+  },
+  "carbonFootprint": {
+    "totalKgCo2ePerKwh": 74.2,
+    "performanceClass": "C",
+    "rawMaterialsSharePct": 54.0,
+    "mainProductionSharePct": 31.5,
+    "distributionSharePct": 6.0,
+    "endOfLifeSharePct": 8.5,
+    "webLinkToPublicStudy": "https://id.alpinestorage.example.eu/docs/cf-lfp10.pdf",
+    "methodologyStandard": "EU 2023/1542 Annex II / ISO 14067",
+    "absoluteFootprintKgCo2e": 756.84
+  },
+  "dueDiligence": {
+    "policyReportUrl": "https://id.alpinestorage.example.eu/docs/dd-2027.pdf",
+    "supplyChainIndices": "IRMA / RMI RMAP",
+    "cobaltSourceRegion": "NONE (Cobalt-free LFP)",
+    "lithiumSourceRegion": "Australia",
+    "nickelSourceRegion": "NONE (LFP)",
+    "naturalGraphiteSourceRegion": "Synthetic graphite"
+  },
+  "materials": {
+    "batteryChemistry": "LFP (LiFePO4 prismatic)",
+    "criticalRawMaterials": ["Lithium", "Phosphorus", "Graphite"],
+    "hazardousSubstances": ["LiPF6 carbonate electrolyte"],
+    "svhcDeclaration": "No REACH SVHC > 0.1% w/w",
+    "casingMaterial": "Powder-coated galvanized steel IP54"
+  },
+  "circularity": {
+    "recycledLithiumPreConsumerPct": 2.5,
+    "endOfLifeCollectionInfoUrl": "https://id.alpinestorage.example.eu/docs/eol-bess"
+  },
+  "performance": {
+    "ratedCapacityAh": 200.0,
+    "ratedEnergyKwh": 10.24,
+    "nominalVoltageV": 51.2,
+    "minVoltageV": 44.8,
+    "maxVoltageV": 57.6,
+    "originalPowerCapabilityW": 5120,
+    "maxPermittedPowerW": 10240,
+    "expectedLifetimeCycles": 6000,
+    "expectedLifetimeYears": 15,
+    "cycleLifeReferenceTest": "IEC 62620:2014",
+    "cRateReference": 0.5,
+    "roundTripEnergyEfficiencyPct": 95.1,
+    "initialSelfDischargeRatePctPerMonth": 1.2,
+    "initialInternalResistanceMohm": 22.4,
+    "temperatureRangeIdleC": "-10 to +50 C",
+    "sohCapacityFadeThresholdPct": 80
+  }
+}

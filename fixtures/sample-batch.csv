@@ -1,0 +1,4 @@
+gtin14,serial_number,battery_category,manufacturer_id,model_name,rated_capacity_kwh,battery_chemistry,nominal_voltage_v,rated_capacity_ah,manufacturing_date,carbon_footprint_kg_co2e_per_kwh,carbon_footprint_class
+04260999990010,EBIKE-2027-001,LMT,EORI-DE4829104400,NV-DOWNTUBE-48V-630,0.63,NMC 811,48.0,13.1,2027-01-12,68.4,B
+04260999990027,BESS-2027-002,INDUSTRIAL_GT_2KWH,EORI-AT771209881,AS-RACK-LFP-10.2KWH,10.24,LFP,51.2,200.0,2027-01-25,74.2,C
+04260999990034,EV82-2027-003,EV,EORI-PL6852001122,BD-EV-NMC811-82KWH,82.0,NMC 811,400.0,205.0,2027-01-30,61.8,B

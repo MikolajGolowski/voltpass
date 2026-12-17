@@ -1,0 +1,90 @@
+{
+  "@context": [
+    "https://w3id.org/battery-passport/v1",
+    "https://voltpass.techrelis.com/ns/din-99100-2025.jsonld"
+  ],
+  "@type": "BatteryPassport",
+  "batteryIdentifier": "https://id.balticdrive.example.eu/01/04260999990034/21/EV82-NMC-2027-0088",
+  "gs1DigitalLink": "https://id.balticdrive.example.eu/01/04260999990034/21/EV82-NMC-2027-0088",
+  "batteryCategory": "EV",
+  "manufacturer": {
+    "identifier": "EORI-PL6852001122",
+    "name": "BalticDrive Powertrain Sp. z o.o.",
+    "address": "ul. Przemyslowa 22, 80-542 Gdansk, Poland",
+    "email": "passport@balticdrive.example.eu"
+  },
+  "manufacturingPlace": "Gdansk, Poland",
+  "manufacturingDate": "2027-01-30",
+  "puttingIntoServiceDate": "2027-02-19",
+  "batteryStatus": "ORIGINAL",
+  "batteryMassKg": 468.0,
+  "batteryModel": "BD-EV-NMC811-82KWH",
+  "warrantyPeriodYears": 8,
+  "labels": {
+    "separateCollectionSymbol": true,
+    "cadmiumLeadSymbol": "NONE",
+    "extinguishingAgent": "Copious water flood cooling per ISO 17840",
+    "meaningOfSymbolsUrl": "https://id.balticdrive.example.eu/docs/symbols.pdf"
+  },
+  "conformity": {
+    "euDeclarationOfConformityUrl": "https://id.balticdrive.example.eu/docs/eu-doc-bd82.pdf",
+    "ceMarkingDeclared": true,
+    "safetyMeasuresUrl": "https://id.balticdrive.example.eu/docs/rescue-sheet.pdf"
+  },
+  "carbonFootprint": {
+    "totalKgCo2ePerKwh": 61.8,
+    "performanceClass": "B",
+    "rawMaterialsSharePct": 59.4,
+    "mainProductionSharePct": 27.6,
+    "distributionSharePct": 4.2,
+    "endOfLifeSharePct": 8.8,
+    "webLinkToPublicStudy": "https://id.balticdrive.example.eu/docs/cf-study-bd82.pdf",
+    "methodologyStandard": "EU 2023/1542 Annex II Delegated Act / ISO 14067",
+    "absoluteFootprintKgCo2e": 5067.6
+  },
+  "dueDiligence": {
+    "policyReportUrl": "https://id.balticdrive.example.eu/docs/due-diligence-2027.pdf",
+    "supplyChainIndices": "IRMA 75 + RMI RMAP",
+    "cobaltSourceRegion": "Australia / Finland refined",
+    "lithiumSourceRegion": "Australia / Chile",
+    "nickelSourceRegion": "Finland / Canada",
+    "naturalGraphiteSourceRegion": "Mozambique / Synthetic"
+  },
+  "materials": {
+    "batteryChemistry": "NMC 811 (LiNi0.8Mn0.1Co0.1O2 pouch)",
+    "criticalRawMaterials": ["Lithium", "Cobalt", "Nickel", "Natural Graphite"],
+    "hazardousSubstances": ["LiPF6", "EC/EMC carbonate electrolyte"],
+    "svhcDeclaration": "REACH Annex XVII compliant; SCIP registered",
+    "casingMaterial": "Die-cast Aluminum AlSi10Mg IP67"
+  },
+  "circularity": {
+    "recycledCobaltPreConsumerPct": 5.0,
+    "recycledCobaltPostConsumerPct": 16.2,
+    "recycledLithiumPreConsumerPct": 2.4,
+    "recycledLithiumPostConsumerPct": 6.1,
+    "recycledNickelPreConsumerPct": 4.0,
+    "recycledNickelPostConsumerPct": 6.5,
+    "recycledLeadPostConsumerPct": 0,
+    "renewableContentSharePct": 2.0,
+    "endOfLifeCollectionInfoUrl": "https://id.balticdrive.example.eu/docs/takeback",
+    "wastePreventionInfoUrl": "https://id.balticdrive.example.eu/docs/second-life"
+  },
+  "performance": {
+    "ratedCapacityAh": 205.0,
+    "ratedEnergyKwh": 82.0,
+    "nominalVoltageV": 400.0,
+    "minVoltageV": 300.0,
+    "maxVoltageV": 453.6,
+    "originalPowerCapabilityW": 185000,
+    "maxPermittedPowerW": 240000,
+    "expectedLifetimeCycles": 2000,
+    "expectedLifetimeYears": 12,
+    "cycleLifeReferenceTest": "IEC 62660-1 / UN GTR 22",
+    "cRateReference": 1.0,
+    "roundTripEnergyEfficiencyPct": 94.6,
+    "initialSelfDischargeRatePctPerMonth": 1.4,
+    "initialInternalResistanceMohm": 48.5,
+    "temperatureRangeIdleC": "-30 to +60 C",
+    "sohCapacityFadeThresholdPct": 80
+  }
+}

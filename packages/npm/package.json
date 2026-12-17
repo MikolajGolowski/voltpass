@@ -1,0 +1,41 @@
+{
+  "name": "voltpass-cli",
+  "version": "1.0.0",
+  "description": "Deterministic EU Battery Passport (Reg. 2023/1542 & DIN DKE SPEC 99100) validator, Annex XIII tier auditor, GS1 QR checker, and JSON-LD compiler.",
+  "type": "module",
+  "license": "MIT",
+  "author": "techrelis Sp. z o.o. <mikolaj@techrelis.com>",
+  "homepage": "https://voltpass.techrelis.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MikolajGolowski/voltpass.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MikolajGolowski/voltpass/issues",
+    "email": "mikolaj@techrelis.com"
+  },
+  "keywords": [
+    "eu-battery-passport",
+    "din-99100",
+    "reg-2023-1542",
+    "gs1-digital-link",
+    "annex-xiii",
+    "json-ld",
+    "bess",
+    "lmt",
+    "ev-battery"
+  ],
+  "bin": {
+    "voltpass-cli": "./bin/voltpass-cli.mjs"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "spec",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

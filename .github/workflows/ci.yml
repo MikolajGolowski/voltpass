@@ -1,0 +1,21 @@
+name: VoltPass CLI Smoke Tests
+on: [push, pull_request]
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test Node CLI
+        run: |
+          node packages/npm/bin/voltpass-cli.mjs validate fixtures/lmt-ebike-48v.jsonld --tier public
+          node packages/npm/bin/voltpass-cli.mjs gs1 "https://id.example.eu/01/04260999990010/21/EBIKE-001"
+      - name: Test Python CLI
+        run: |
+          PYTHONPATH=packages/pypi python -m voltpass.cli validate fixtures/lmt-ebike-48v.jsonld --tier public
+          PYTHONPATH=packages/pypi python -m voltpass.cli gs1 "https://id.example.eu/01/04260999990010/21/EBIKE-001"

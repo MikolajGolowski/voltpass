@@ -1,0 +1,71 @@
+{
+  "@context": [
+    "https://w3id.org/battery-passport/v1",
+    "https://voltpass.techrelis.com/ns/din-99100-2025.jsonld"
+  ],
+  "@type": "BatteryPassport",
+  "batteryIdentifier": "https://id.nordicvelo.example.eu/01/04260999990010/21/EBIKE-2027-001",
+  "gs1DigitalLink": "https://id.nordicvelo.example.eu/01/04260999990010/21/EBIKE-2027-001",
+  "batteryCategory": "LMT",
+  "manufacturer": {
+    "identifier": "EORI-DE4829104400",
+    "name": "NordicVelo Mobility GmbH",
+    "address": "Industriestr. 14, 20457 Hamburg, Germany",
+    "email": "compliance@nordicvelo.example.eu"
+  },
+  "manufacturingPlace": "Gdansk, Poland",
+  "manufacturingDate": "2027-01-12",
+  "puttingIntoServiceDate": "2027-02-20",
+  "batteryStatus": "ORIGINAL",
+  "batteryMassKg": 3.45,
+  "batteryModel": "NV-DOWNTUBE-48V-630",
+  "warrantyPeriodYears": 3,
+  "labels": {
+    "separateCollectionSymbol": true,
+    "cadmiumLeadSymbol": "NONE",
+    "extinguishingAgent": "Water spray, Class D dry powder",
+    "meaningOfSymbolsUrl": "https://id.nordicvelo.example.eu/docs/symbols.pdf"
+  },
+  "conformity": {
+    "euDeclarationOfConformityUrl": "https://id.nordicvelo.example.eu/docs/eu-doc-nv630.pdf",
+    "ceMarkingDeclared": true
+  },
+  "carbonFootprint": {
+    "methodologyStandard": "EU 2023/1542 Annex II Draft"
+  },
+  "dueDiligence": {
+    "policyReportUrl": "https://id.nordicvelo.example.eu/docs/due-diligence-2027.pdf",
+    "supplyChainIndices": "RMI RMAP Verified",
+    "lithiumSourceRegion": "Chile / Australia"
+  },
+  "materials": {
+    "batteryChemistry": "NMC 811 (21700 cylindrical)",
+    "criticalRawMaterials": ["Lithium", "Cobalt", "Nickel", "Natural Graphite"],
+    "hazardousSubstances": ["LiPF6 carbonate electrolyte"],
+    "svhcDeclaration": "REACH Annex XVII compliant",
+    "casingMaterial": "Extruded Aluminum EN AW-6060",
+    "cellBillOfMaterials": [
+      { "part": "21700-50E Cell", "qty": 39, "massKg": 2.69 },
+      { "part": "BMS-13S-30A Board", "qty": 1, "massKg": 0.14 }
+    ]
+  },
+  "circularity": {
+    "recycledCobaltPreConsumerPct": 4.2,
+    "recycledCobaltPostConsumerPct": 11.8,
+    "endOfLifeCollectionInfoUrl": "https://id.nordicvelo.example.eu/docs/takeback",
+    "wastePreventionInfoUrl": "https://id.nordicvelo.example.eu/docs/waste-prevention",
+    "dismantlingManualUrl": "https://service.nordicvelo.example.eu/manuals/nv630-dismantling.pdf"
+  },
+  "performance": {
+    "ratedCapacityAh": 13.1,
+    "ratedEnergyKwh": 0.63,
+    "nominalVoltageV": 48.0,
+    "minVoltageV": 39.0,
+    "maxVoltageV": 54.6,
+    "originalPowerCapabilityW": 750,
+    "maxPermittedPowerW": 1100,
+    "expectedLifetimeCycles": 1000,
+    "expectedLifetimeYears": 7,
+    "roundTripEnergyEfficiencyPct": 93.2
+  }
+}
